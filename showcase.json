@@ -1,0 +1,76 @@
+{
+  "repos": [
+    {
+      "modelSlug": "claude-fable-5-2",
+      "url": "https://github.com/evalcases/awesome-claude-fable-5-2-cases"
+    },
+    {
+      "modelSlug": "gemini-4-argon",
+      "url": "https://github.com/evalcases/awesome-gemini-4-argon-cases"
+    },
+    {
+      "modelSlug": "claude-opus-5-5",
+      "url": "https://github.com/evalcases/awesome-claude-opus-5-5-cases"
+    },
+    {
+      "modelSlug": "gpt-6-2-astra",
+      "url": "https://github.com/evalcases/awesome-gpt-6-2-astra-cases"
+    },
+    {
+      "modelSlug": "seedance-2-5",
+      "url": "https://github.com/evalcases/awesome-seedance-2-5-cases"
+    },
+    {
+      "modelSlug": "minimax-m4",
+      "url": "https://github.com/evalcases/awesome-minimax-m4-cases"
+    },
+    {
+      "modelSlug": "gemini-4-hydrogen",
+      "url": "https://github.com/evalcases/awesome-gemini-4-hydrogen-cases"
+    },
+    {
+      "modelSlug": "gemini-4-carbon",
+      "url": "https://github.com/evalcases/awesome-gemini-4-carbon-cases"
+    },
+    {
+      "modelSlug": "gemini-4-neon",
+      "url": "https://github.com/evalcases/awesome-gemini-4-neon-cases"
+    },
+    {
+      "modelSlug": "gpt-6-2-sol",
+      "url": "https://github.com/evalcases/awesome-gpt-6-2-sol-cases"
+    },
+    {
+      "modelSlug": "qwen4-max-preview",
+      "url": "https://github.com/evalcases/awesome-qwen4-max-preview-cases"
+    },
+    {
+      "modelSlug": "step-5",
+      "url": "https://github.com/evalcases/awesome-step-5-cases"
+    },
+    {
+      "modelSlug": "glm-5-4",
+      "url": "https://github.com/evalcases/awesome-glm-5-4-cases"
+    },
+    {
+      "modelSlug": "deepseek-v4-1-flash",
+      "url": "https://github.com/evalcases/awesome-deepseek-v4-1-flash-cases"
+    },
+    {
+      "modelSlug": "magi-2",
+      "url": "https://github.com/evalcases/awesome-magi-2-cases"
+    },
+    {
+      "modelSlug": "happywan",
+      "url": "https://github.com/evalcases/awesome-happywan-cases"
+    },
+    {
+      "modelSlug": "qwen4-35b-a3b",
+      "url": "https://github.com/evalcases/awesome-qwen4-35b-a3b-cases"
+    },
+    {
+      "modelSlug": "gpt-6-astra",
+      "url": "https://github.com/evalcases/awesome-gpt-6-astra-cases"
+    }
+  ]
+}
