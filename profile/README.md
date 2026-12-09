@@ -1,6 +1,6 @@
 <a href="https://www.evalcases.com"><img src="https://raw.githubusercontent.com/evalcases/.github/main/profile/banner.png" alt="VibeBench — what new AI models actually make" width="100%"></a>
 
-Every new model launch comes with a flood of demos. **VibeBench** keeps the best ones: the posts people actually liked, with the prompt when it was shared, the output, and a link to watch or run it. One repo per model, newest first — 1140 cases so far.
+Every new model launch comes with a flood of demos. **VibeBench** keeps the best ones: the posts people actually liked, with the prompt when it was shared, the output, and a link to watch or run it. One repo per model, newest first — 1139 cases so far.
 
 **[🌐 evalcases.com](https://www.evalcases.com)** · [Compare models side by side](https://www.evalcases.com/compare) · [Submit a case](https://www.evalcases.com/submit)
 
@@ -14,7 +14,7 @@ Every new model launch comes with a flood of demos. **VibeBench** keeps the best
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-minimax-m4-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-minimax-m4-cases/main/assets/thumbs/minimax-m4-kaset-tp-01-tape.jpg" width="260" alt="MiniMax M4"></a><br><a href="https://github.com/evalcases/awesome-minimax-m4-cases"><b>MiniMax M4</b></a><br><sub>MiniMax · Dec 3, 2026 · 75 cases</sub></td>
-<td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-step-5-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-step-5-cases/main/assets/thumbs/city-pop-cel-animation-step-5.jpg" width="260" alt="Step 5"></a><br><a href="https://github.com/evalcases/awesome-step-5-cases"><b>Step 5</b></a><br><sub>StepFun · Dec 1, 2026 · 38 cases</sub><br><sub>Code name: HungerG</sub></td>
+<td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-step-5-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-step-5-cases/main/assets/thumbs/city-pop-cel-animation-step-5.jpg" width="260" alt="Step 5"></a><br><a href="https://github.com/evalcases/awesome-step-5-cases"><b>Step 5</b></a><br><sub>StepFun · Dec 1, 2026 · 37 cases</sub><br><sub>Code name: HungerG</sub></td>
 <td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-glm-5-4-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-glm-5-4-cases/main/assets/thumbs/brickwild.jpg" width="260" alt="GLM-5.4"></a><br><a href="https://github.com/evalcases/awesome-glm-5-4-cases"><b>GLM-5.4</b></a><br><sub>Z.ai · Nov 23, 2026 · 21 cases</sub></td>
 </tr>
 <tr>
