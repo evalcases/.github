@@ -1,6 +1,6 @@
 <a href="https://www.evalcases.com"><img src="https://raw.githubusercontent.com/evalcases/.github/main/profile/banner.png" alt="EvalCases — what new AI models actually make" width="100%"></a>
 
-Every new model launch comes with a flood of demos. **EvalCases** keeps the best ones: the posts people actually liked, with the prompt when it was shared, the output, and a link to watch or run it. One repo per model, newest first — 1746 cases so far.
+Every new model launch comes with a flood of demos. **EvalCases** keeps the best ones: the posts people actually liked, with the prompt when it was shared, the output, and a link to watch or run it. One repo per model, newest first — 1765 cases so far.
 
 **[🌐 evalcases.com](https://www.evalcases.com)** · [Compare models side by side](https://www.evalcases.com/compare) · [Submit a case](https://www.evalcases.com/submit)
 
@@ -8,7 +8,7 @@ Every new model launch comes with a flood of demos. **EvalCases** keeps the best
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-gpt-6-3-astra-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-gpt-6-3-astra-cases/main/assets/thumbs/dimillian-gpt-6-3-astra-crystal-palace.jpg" width="260" alt="GPT-6.3 Astra"></a><br><a href="https://github.com/evalcases/awesome-gpt-6-3-astra-cases"><b>GPT-6.3 Astra</b></a><br><sub>OpenAI · Dec 10, 2026 · 153 cases</sub></td>
+<td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-gpt-6-3-astra-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-gpt-6-3-astra-cases/main/assets/thumbs/dimillian-gpt-6-3-astra-crystal-palace.jpg" width="260" alt="GPT-6.3 Astra"></a><br><a href="https://github.com/evalcases/awesome-gpt-6-3-astra-cases"><b>GPT-6.3 Astra</b></a><br><sub>OpenAI · Dec 10, 2026 · 171 cases</sub></td>
 <td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-nano-banana-3-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-nano-banana-3-cases/main/assets/thumbs/googledeepmind-nano-banana-3-launch-2130347348953845824.jpg" width="260" alt="Nano Banana 3"></a><br><a href="https://github.com/evalcases/awesome-nano-banana-3-cases"><b>Nano Banana 3</b></a><br><sub>Google · Dec 7, 2026 · 49 cases</sub></td>
 <td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-happywan-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-happywan-cases/main/assets/thumbs/agonyframe-happywan-710693.jpg" width="260" alt="HappyWan"></a><br><a href="https://github.com/evalcases/awesome-happywan-cases"><b>HappyWan</b></a><br><sub>Alibaba Cloud · Dec 6, 2026 · 560 cases</sub><br><sub>Code name: Black Falcon</sub></td>
 </tr>
@@ -30,7 +30,7 @@ Every new model launch comes with a flood of demos. **EvalCases** keeps the best
 <tr>
 <td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-qwen4-max-preview-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-qwen4-max-preview-cases/main/assets/thumbs/unity-playable-game.jpg" width="260" alt="Qwen 4 Max (Preview)"></a><br><a href="https://github.com/evalcases/awesome-qwen4-max-preview-cases"><b>Qwen 4 Max (Preview)</b></a><br><sub>Alibaba Cloud · Nov 10, 2026 · 34 cases</sub></td>
 <td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-gemini-4-carbon-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-gemini-4-carbon-cases/main/assets/thumbs/carbon-mechanical-flower.jpg" width="260" alt="Gemini 4 Carbon"></a><br><a href="https://github.com/evalcases/awesome-gemini-4-carbon-cases"><b>Gemini 4 Carbon</b></a><br><sub>Google · Nov 9, 2026 · 58 cases</sub></td>
-<td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-claude-fable-5-2-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-claude-fable-5-2-cases/main/assets/thumbs/saltline-fps.jpg" width="260" alt="Claude Fable 5.2"></a><br><a href="https://github.com/evalcases/awesome-claude-fable-5-2-cases"><b>Claude Fable 5.2</b></a><br><sub>Anthropic · Nov 8, 2026 · 129 cases</sub></td>
+<td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-claude-fable-5-2-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-claude-fable-5-2-cases/main/assets/thumbs/saltline-fps.jpg" width="260" alt="Claude Fable 5.2"></a><br><a href="https://github.com/evalcases/awesome-claude-fable-5-2-cases"><b>Claude Fable 5.2</b></a><br><sub>Anthropic · Nov 8, 2026 · 130 cases</sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-gpt-image-2-6-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-gpt-image-2-6-cases/main/assets/thumbs/just-sharon7-gpt-image-2-6-split-panel-posters.jpg" width="260" alt="GPT Image 2.6"></a><br><a href="https://github.com/evalcases/awesome-gpt-image-2-6-cases"><b>GPT Image 2.6</b></a><br><sub>OpenAI · Nov 3, 2026 · 8 cases</sub></td>
