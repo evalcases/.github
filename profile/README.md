@@ -1,6 +1,6 @@
 <a href="https://www.evalcases.com"><img src="https://raw.githubusercontent.com/evalcases/.github/main/profile/banner.png" alt="EvalCases — what new AI models actually make" width="100%"></a>
 
-Every new model launch comes with a flood of demos. **EvalCases** keeps the best ones: the posts people actually liked, with the prompt when it was shared, the output, and a link to watch or run it. One repo per model, newest first — 1611 cases so far.
+Every new model launch comes with a flood of demos. **EvalCases** keeps the best ones: the posts people actually liked, with the prompt when it was shared, the output, and a link to watch or run it. One repo per model, newest first — 1612 cases so far.
 
 **[🌐 evalcases.com](https://www.evalcases.com)** · [Compare models side by side](https://www.evalcases.com/compare) · [Submit a case](https://www.evalcases.com/submit)
 
@@ -33,7 +33,7 @@ Every new model launch comes with a flood of demos. **EvalCases** keeps the best
 <td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-claude-fable-5-2-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-claude-fable-5-2-cases/main/assets/thumbs/saltline-fps.jpg" width="260" alt="Claude Fable 5.2"></a><br><a href="https://github.com/evalcases/awesome-claude-fable-5-2-cases"><b>Claude Fable 5.2</b></a><br><sub>Anthropic · Nov 8, 2026 · 129 cases</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-gpt-image-2-6-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-gpt-image-2-6-cases/main/assets/thumbs/timjayas-nano-banana-3-vs-gpt-arena-2130201941829689541.jpg" width="260" alt="GPT Image 2.6"></a><br><a href="https://github.com/evalcases/awesome-gpt-image-2-6-cases"><b>GPT Image 2.6</b></a><br><sub>OpenAI · Nov 3, 2026 · 7 cases</sub></td>
+<td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-gpt-image-2-6-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-gpt-image-2-6-cases/main/assets/thumbs/just-sharon7-gpt-image-2-6-split-panel-posters.jpg" width="260" alt="GPT Image 2.6"></a><br><a href="https://github.com/evalcases/awesome-gpt-image-2-6-cases"><b>GPT Image 2.6</b></a><br><sub>OpenAI · Nov 3, 2026 · 8 cases</sub></td>
 <td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-deepseek-v4-1-flash-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-deepseek-v4-1-flash-cases/main/assets/thumbs/deepseek-v4-1-flash-apex-f1-configurator.jpg" width="260" alt="DeepSeek V4.1 Flash"></a><br><a href="https://github.com/evalcases/awesome-deepseek-v4-1-flash-cases"><b>DeepSeek V4.1 Flash</b></a><br><sub>DeepSeek · Oct 16, 2026 · 15 cases</sub></td>
 <td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-gemini-4-argon-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-gemini-4-argon-cases/main/assets/thumbs/fourier-epicycles-cycling-pelican.jpg" width="260" alt="Gemini 4 Argon"></a><br><a href="https://github.com/evalcases/awesome-gemini-4-argon-cases"><b>Gemini 4 Argon</b></a><br><sub>Google · Oct 12, 2026 · 116 cases</sub></td>
 </tr>
