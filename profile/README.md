@@ -1,6 +1,6 @@
 <a href="https://www.evalcases.com"><img src="https://raw.githubusercontent.com/evalcases/.github/main/profile/banner.png" alt="EvalCases — what new AI models actually make" width="100%"></a>
 
-Every new model launch comes with a flood of demos. **EvalCases** keeps the best ones: the posts people actually liked, with the prompt when it was shared, the output, and a link to watch or run it. One repo per model, newest first — 2137 cases so far.
+Every new model launch comes with a flood of demos. **EvalCases** keeps the best ones: the posts people actually liked, with the prompt when it was shared, the output, and a link to watch or run it. One repo per model, newest first — 2138 cases so far.
 
 **[🌐 evalcases.com](https://www.evalcases.com)** · [Compare models side by side](https://www.evalcases.com/compare) · [Submit a case](https://www.evalcases.com/submit)
 
@@ -9,7 +9,7 @@ Every new model launch comes with a flood of demos. **EvalCases** keeps the best
 <table>
 <tr>
 <td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-gpt-6-3-astra-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-gpt-6-3-astra-cases/main/assets/thumbs/bohemian-rhapsody-from-one-beep.jpg" width="260" alt="GPT-6.3 Astra"></a><br><a href="https://github.com/evalcases/awesome-gpt-6-3-astra-cases"><b>GPT-6.3 Astra</b></a><br><sub>OpenAI · Dec 10, 2026 · 507 cases</sub></td>
-<td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-midjourney-v9-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-midjourney-v9-cases/main/assets/thumbs/midjourney-v9-cyberpunk-corpo-aesthetic.jpg" width="260" alt="Midjourney V9"></a><br><a href="https://github.com/evalcases/awesome-midjourney-v9-cases"><b>Midjourney V9</b></a><br><sub>Midjourney · Dec 8, 2026 · 23 cases</sub></td>
+<td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-midjourney-v9-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-midjourney-v9-cases/main/assets/thumbs/midjourney-v9-cyberpunk-corpo-aesthetic.jpg" width="260" alt="Midjourney V9"></a><br><a href="https://github.com/evalcases/awesome-midjourney-v9-cases"><b>Midjourney V9</b></a><br><sub>Midjourney · Dec 8, 2026 · 24 cases</sub></td>
 <td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-nano-banana-3-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-nano-banana-3-cases/main/assets/thumbs/googledeepmind-nano-banana-3-launch-2130347348953845824.jpg" width="260" alt="Nano Banana 3"></a><br><a href="https://github.com/evalcases/awesome-nano-banana-3-cases"><b>Nano Banana 3</b></a><br><sub>Google · Dec 7, 2026 · 53 cases</sub></td>
 </tr>
 <tr>
