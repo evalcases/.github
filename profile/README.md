@@ -1,6 +1,6 @@
 <a href="https://www.evalcases.com"><img src="https://raw.githubusercontent.com/evalcases/.github/main/profile/banner.png" alt="EvalCases — what new AI models actually make" width="100%"></a>
 
-Every new model launch comes with a flood of demos. **EvalCases** keeps the best ones: the posts people actually liked, with the prompt when it was shared, the output, and a link to watch or run it. One repo per model, newest first — 2968 cases so far.
+Every new model launch comes with a flood of demos. **EvalCases** keeps the best ones: the posts people actually liked, with the prompt when it was shared, the output, and a link to watch or run it. One repo per model, newest first — 2971 cases so far.
 
 **[🌐 evalcases.com](https://www.evalcases.com)** · [Compare models side by side](https://www.evalcases.com/compare) · [Submit a case](https://www.evalcases.com/submit)
 
@@ -8,9 +8,9 @@ Every new model launch comes with a flood of demos. **EvalCases** keeps the best
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-claude-opus-5-6-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-claude-opus-5-6-cases/main/assets/thumbs/the-last-boring-slide.jpg" width="260" alt="Claude Opus 5.6"></a><br><a href="https://github.com/evalcases/awesome-claude-opus-5-6-cases"><b>Claude Opus 5.6</b></a><br><sub>Anthropic · Dec 20, 2026 · 38 cases</sub></td>
+<td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-claude-opus-5-6-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-claude-opus-5-6-cases/main/assets/thumbs/the-last-boring-slide.jpg" width="260" alt="Claude Opus 5.6"></a><br><a href="https://github.com/evalcases/awesome-claude-opus-5-6-cases"><b>Claude Opus 5.6</b></a><br><sub>Anthropic · Dec 20, 2026 · 39 cases</sub></td>
 <td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-gpt-ada-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-gpt-ada-cases/main/assets/thumbs/openai-gpt-ada-critterz-bite-size-town-games.jpg" width="260" alt="GPT-Ada"></a><br><a href="https://github.com/evalcases/awesome-gpt-ada-cases"><b>GPT-Ada</b></a><br><sub>OpenAI · Dec 20, 2026 · 17 cases</sub></td>
-<td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-claude-sonnet-5-6-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-claude-sonnet-5-6-cases/main/assets/thumbs/0xtobiet-sonnet-5-6-3d-canyon-waterfall-code.jpg" width="260" alt="Claude Sonnet 5.6"></a><br><a href="https://github.com/evalcases/awesome-claude-sonnet-5-6-cases"><b>Claude Sonnet 5.6</b></a><br><sub>Anthropic · Dec 20, 2026 · 6 cases</sub></td>
+<td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-claude-sonnet-5-6-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-claude-sonnet-5-6-cases/main/assets/thumbs/0xtobiet-sonnet-5-6-3d-canyon-waterfall-code.jpg" width="260" alt="Claude Sonnet 5.6"></a><br><a href="https://github.com/evalcases/awesome-claude-sonnet-5-6-cases"><b>Claude Sonnet 5.6</b></a><br><sub>Anthropic · Dec 20, 2026 · 7 cases</sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-seedance-2-6-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-seedance-2-6-cases/main/assets/thumbs/tsutsumu263-seedance-2-6-showcase.jpg" width="260" alt="Seedance 2.6"></a><br><a href="https://github.com/evalcases/awesome-seedance-2-6-cases"><b>Seedance 2.6</b></a><br><sub>ByteDance Seed · Dec 15, 2026 · 35 cases</sub></td>
@@ -49,7 +49,7 @@ Every new model launch comes with a flood of demos. **EvalCases** keeps the best
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-gpt-6-1-sol-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-gpt-6-1-sol-cases/main/assets/thumbs/azuchi-momoyama-castle-town.jpg" width="260" alt="GPT-6.1 Sol"></a><br><a href="https://github.com/evalcases/awesome-gpt-6-1-sol-cases"><b>GPT-6.1 Sol</b></a><br><sub>OpenAI · Sep 28, 2026 · 9 cases</sub></td>
-<td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-claude-opus-5-5-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-claude-opus-5-5-cases/main/assets/thumbs/twoclipping-opus-5-5-twoclipping-402193.jpg" width="260" alt="Claude Opus 5.5"></a><br><a href="https://github.com/evalcases/awesome-claude-opus-5-5-cases"><b>Claude Opus 5.5</b></a><br><sub>Anthropic · Sep 21, 2026 · 120 cases</sub></td>
+<td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-claude-opus-5-5-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-claude-opus-5-5-cases/main/assets/thumbs/twoclipping-opus-5-5-twoclipping-402193.jpg" width="260" alt="Claude Opus 5.5"></a><br><a href="https://github.com/evalcases/awesome-claude-opus-5-5-cases"><b>Claude Opus 5.5</b></a><br><sub>Anthropic · Sep 21, 2026 · 121 cases</sub></td>
 <td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-grok-4-7-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-grok-4-7-cases/main/assets/thumbs/hand-extensor-tendons-blender-grok.jpg" width="260" alt="Grok 4.7"></a><br><a href="https://github.com/evalcases/awesome-grok-4-7-cases"><b>Grok 4.7</b></a><br><sub>xAI · Sep 21, 2026 · 5 cases</sub></td>
 </tr>
 <tr>
