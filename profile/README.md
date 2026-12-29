@@ -1,6 +1,6 @@
 <a href="https://www.evalcases.com"><img src="https://raw.githubusercontent.com/evalcases/.github/main/profile/banner.png" alt="EvalCases — what new AI models actually make" width="100%"></a>
 
-Every new model launch comes with a flood of demos. **EvalCases** keeps the best ones: the posts people actually liked, with the prompt when it was shared, the output, and a link to watch or run it. One repo per model, newest first — 3929 cases so far.
+Every new model launch comes with a flood of demos. **EvalCases** keeps the best ones: the posts people actually liked, with the prompt when it was shared, the output, and a link to watch or run it. One repo per model, newest first — 3931 cases so far.
 
 **[🌐 evalcases.com](https://www.evalcases.com)** · [Compare models side by side](https://www.evalcases.com/compare) · [Submit a case](https://www.evalcases.com/submit)
 
@@ -8,7 +8,7 @@ Every new model launch comes with a flood of demos. **EvalCases** keeps the best
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-claude-opus-5-6-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-claude-opus-5-6-cases/main/assets/thumbs/the-last-boring-slide.jpg" width="260" alt="Claude Opus 5.6"></a><br><a href="https://github.com/evalcases/awesome-claude-opus-5-6-cases"><b>Claude Opus 5.6</b></a><br><sub>Anthropic · Dec 21, 2026 · 372 cases</sub></td>
+<td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-claude-opus-5-6-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-claude-opus-5-6-cases/main/assets/thumbs/the-last-boring-slide.jpg" width="260" alt="Claude Opus 5.6"></a><br><a href="https://github.com/evalcases/awesome-claude-opus-5-6-cases"><b>Claude Opus 5.6</b></a><br><sub>Anthropic · Dec 21, 2026 · 373 cases</sub></td>
 <td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-gpt-ada-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-gpt-ada-cases/main/assets/thumbs/gpt-ada-robot-collaboration-animation.jpg" width="260" alt="GPT-Ada"></a><br><a href="https://github.com/evalcases/awesome-gpt-ada-cases"><b>GPT-Ada</b></a><br><sub>OpenAI · Dec 21, 2026 · 60 cases</sub></td>
 <td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-claude-sonnet-5-6-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-claude-sonnet-5-6-cases/main/assets/thumbs/0xtobiet-sonnet-5-6-3d-canyon-waterfall-code.jpg" width="260" alt="Claude Sonnet 5.6"></a><br><a href="https://github.com/evalcases/awesome-claude-sonnet-5-6-cases"><b>Claude Sonnet 5.6</b></a><br><sub>Anthropic · Dec 21, 2026 · 22 cases</sub></td>
 </tr>
@@ -59,7 +59,7 @@ Every new model launch comes with a flood of demos. **EvalCases** keeps the best
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-gpt-6-astra-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-gpt-6-astra-cases/main/assets/thumbs/spider-man-swinging-through-neon-city-game.jpg" width="260" alt="GPT-6 Astra"></a><br><a href="https://github.com/evalcases/awesome-gpt-6-astra-cases"><b>GPT-6 Astra</b></a><br><sub>OpenAI · Sep 3, 2026 · 16 cases</sub></td>
-<td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-seedance-2-5-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-seedance-2-5-cases/main/assets/thumbs/xmliisu-seedance-2-5-one-punch-baby.jpg" width="260" alt="Seedance 2.5"></a><br><a href="https://github.com/evalcases/awesome-seedance-2-5-cases"><b>Seedance 2.5</b></a><br><sub>ByteDance Seed · Aug 7, 2026 · 198 cases</sub></td>
+<td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-seedance-2-5-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-seedance-2-5-cases/main/assets/thumbs/xmliisu-seedance-2-5-one-punch-baby.jpg" width="260" alt="Seedance 2.5"></a><br><a href="https://github.com/evalcases/awesome-seedance-2-5-cases"><b>Seedance 2.5</b></a><br><sub>ByteDance Seed · Aug 7, 2026 · 199 cases</sub></td>
 <td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-magi-2-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-magi-2-cases/main/assets/thumbs/8co28-magi-2-apex-sister.jpg" width="260" alt="MAGI-2"></a><br><a href="https://github.com/evalcases/awesome-magi-2-cases"><b>MAGI-2</b></a><br><sub>Sand AI · Aug 5, 2026 · 25 cases</sub></td>
 </tr>
 <tr>
