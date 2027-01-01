@@ -1,6 +1,6 @@
 <a href="https://www.evalcases.com"><img src="https://raw.githubusercontent.com/evalcases/.github/main/profile/banner.png" alt="EvalCases — what new AI models actually make" width="100%"></a>
 
-Every new model launch comes with a flood of demos. **EvalCases** keeps the best ones: the posts people actually liked, with the prompt when it was shared, the output, and a link to watch or run it. One repo per model, newest first — 4221 cases so far.
+Every new model launch comes with a flood of demos. **EvalCases** keeps the best ones: the posts people actually liked, with the prompt when it was shared, the output, and a link to watch or run it. One repo per model, newest first — 4222 cases so far.
 
 **[🌐 evalcases.com](https://www.evalcases.com)** · [Compare models side by side](https://www.evalcases.com/compare) · [Submit a case](https://www.evalcases.com/submit)
 
@@ -19,7 +19,7 @@ Every new model launch comes with a flood of demos. **EvalCases** keeps the best
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-muse-video-2-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-muse-video-2-cases/main/assets/thumbs/mannequin-to-realistic-woman-motion.jpg" width="260" alt="Muse Video 2"></a><br><a href="https://github.com/evalcases/awesome-muse-video-2-cases"><b>Muse Video 2</b></a><br><sub>Meta · Dec 16, 2026 · 38 cases</sub></td>
-<td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-kling-4-5-preview-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-kling-4-5-preview-cases/main/assets/thumbs/saitama-scope-target-kling.jpg" width="260" alt="Kling 4.5 Preview"></a><br><a href="https://github.com/evalcases/awesome-kling-4-5-preview-cases"><b>Kling 4.5 Preview</b></a><br><sub>Kling AI · Dec 14, 2026 · 383 cases</sub></td>
+<td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-kling-4-5-preview-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-kling-4-5-preview-cases/main/assets/thumbs/saitama-scope-target-kling.jpg" width="260" alt="Kling 4.5 Preview"></a><br><a href="https://github.com/evalcases/awesome-kling-4-5-preview-cases"><b>Kling 4.5 Preview</b></a><br><sub>Kling AI · Dec 14, 2026 · 384 cases</sub></td>
 <td align="center" valign="top" width="33%"><a href="https://github.com/evalcases/awesome-gpt-6-3-astra-cases"><img src="https://raw.githubusercontent.com/evalcases/awesome-gpt-6-3-astra-cases/main/assets/thumbs/shredded-documents-reconstructed-from-overhead-scan.jpg" width="260" alt="GPT-6.3 Astra"></a><br><a href="https://github.com/evalcases/awesome-gpt-6-3-astra-cases"><b>GPT-6.3 Astra</b></a><br><sub>OpenAI · Dec 11, 2026 · 1114 cases</sub></td>
 </tr>
 <tr>
